@@ -15,7 +15,7 @@
 
 | Репозиторий | Что внутри |
 |---|---|
-| **[CrmArcheonzero](https://github.com/ArcheonZero/CrmArcheonzero)** | Локальная CRM на WPF + MVVM + SQLite — флагман, под него идёт [цикл DevCrm](https://archeonzero.ru/articles/DevCrm/devcrm-00-razrabotka-crm-na-wpf.html) |
+| **[CrmArcheonzero](https://github.com/ArcheonZero/CrmArcheonzero)** | Локальная CRM на WPF + MVVM + SQLite — флагман, под него идёт [цикл DevCrm](https://archeonzero.ru/articles/devcrm/devcrm-00-razrabotka-crm-na-wpf.html) |
 | **[CrmWebArcheonzero](https://github.com/ArcheonZero/CrmWebArcheonzero)** | Веб-CRM на ASP.NET Core: EF Core, мультибазы (SQLite / PostgreSQL / SQL Server), отчёты и экспорт (QuestPDF, EPPlus) |
 | **[CrmAZAdrXam](https://github.com/ArcheonZero/CrmAZAdrXam)** | Android-приложение на Xamarin |
 | **[CrmBlzAZ9.Mob](https://github.com/ArcheonZero/CrmBlzAZ9.Mob)** | Мобильный клиент на .NET MAUI + Blazor Hybrid (Android) |
@@ -33,7 +33,7 @@
 > Живой лог разработки: от «меня парализовало перед собственным проектом» до рабочего приложения.
 > Без прикрас — с багами, рефакторингом и моментом, когда строка впервые появилась в моей таблице.
 
-✦ Начать с начала: **[DevCrm 00 — Меня парализовало перед собственным проектом CRM на WPF](https://archeonzero.ru/articles/DevCrm/devcrm-00-razrabotka-crm-na-wpf.html)**
+✦ Начать с начала: **[DevCrm 00 — Меня парализовало перед собственным проектом CRM на WPF](https://archeonzero.ru/articles/devcrm/devcrm-00-razrabotka-crm-na-wpf.html)**
 
 <!-- ✎ СТАТЬИ — разборы нейросетей. Новую статью добавляй строкой с «✦» и ссылкой. -->
 
