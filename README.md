@@ -35,6 +35,8 @@
 
 ✦ Начать с начала: **[DevCrm 00 — Меня парализовало перед собственным проектом CRM на WPF](https://archeonzero.ru/articles/devcrm/devcrm-00-razrabotka-crm-na-wpf.html)**
 
+✦ В цикле уже шесть частей: **[01 — данные не редактируются](https://archeonzero.ru/articles/devcrm/devcrm-01-dannye-ne-redaktiruyutsya-v-crm.html)** · **[02 — архитектура и слои](https://archeonzero.ru/articles/devcrm/devcrm-02-arhitektura-sloev-crm-na-wpf.html)** · **[03 — корзина и мягкое удаление](https://archeonzero.ru/articles/devcrm/devcrm-03-korzina-myagkoe-udalenie-crm.html)** · **[04 — пользователи и роли](https://archeonzero.ru/articles/devcrm/devcrm-04-polzovateli-i-roli.html)** · **[05 — стилизация интерфейса](https://archeonzero.ru/articles/devcrm/devcrm-05-kandovenko.html)**
+
 <!-- ✎ СТАТЬИ — разборы нейросетей. Новую статью добавляй строкой с «✦» и ссылкой. -->
 
 ## ✦ Статьи
@@ -42,7 +44,9 @@
 > Разборы нейросетей — по личному опыту, с цифрами и без прикрас.
 
    ✦ **[Лимиты DeepSeek для бесплатных: что ограничили, откуда 8,6-кратный рост и что делать](https://archeonzero.ru/articles/ii-kak-katalizator/deepseek-limity.html)**   
-   ✦ Скоро: статья про Z.ai — приложение, форк AZ chat и смена приоритетов по моделям.
+   ✦ **[Z.ai и GLM 5.4: официальный APK, свой форк AZ chat](https://archeonzero.ru/articles/ii-kak-katalizator/zai-chat-glm-5-4.html)**   
+   ✦ **[Лимиты и сбои Kimi, пока DeepSeek прячется под корягу](https://archeonzero.ru/articles/ii-kak-katalizator/kimi-limity-sboi.html)**   
+   ✦ **[Z.ai против DeepSeek, Qwen и Kimi: лимиты, объём и правка кода](https://archeonzero.ru/articles/ii-kak-katalizator/zai-protiv-deepseek-qwen-kimi.html)**
 
 <!-- ✎ ТЕРМИНАЛ — приветствие в духе темы сайта: тот же чёрный экран,
      приглашение «$» и ответ «▸». Это просто код-блок, правь строки
