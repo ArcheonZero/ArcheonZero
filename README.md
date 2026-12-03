@@ -20,9 +20,10 @@
 | **[CrmAZAdrXam](https://github.com/ArcheonZero/CrmAZAdrXam)** | Android-приложение на Xamarin |
 | **[CrmBlzAZ9.Mob](https://github.com/ArcheonZero/CrmBlzAZ9.Mob)** | Мобильный клиент на .NET MAUI + Blazor Hybrid (Android) |
 | **[Zai-AZ-chatApp](https://github.com/ArcheonZero/Zai-AZ-chatApp)** | Android-обёртка чата Z.ai на Kotlin: WebView без браузерной обвязки, превью вложений по тапу, скачивание файлов, MIT-форк Zai-app |
+| **[json2txt](https://github.com/ArcheonZero/json2txt)** | Конвертер JSON-выгрузки переписки в TXT, CSV, HTML и MD: Python без зависимостей, MIT, веб-версия — [на сайте](https://archeonzero.ru/projects/tools/json2txt/) |
 | **[archeonzero.github.io](https://github.com/ArcheonZero/archeonzero.github.io)** | Исходники сайта archeonzero.ru на GitHub Pages: темы, повесть, статьи цикла |
 
-✦ Готовятся к публикации: **Archeonzero CMS** (PHP) · **инструменты для архива** (Python) · **LLMRouter**
+✦ Готовятся к публикации: **Archeonzero CMS** (PHP) · **PartitionTxt** и **DocConverter** (Python) · **LLMRouter**
 
 <!-- ✎ ЦИКЛ DEVCRM. Абзац оформлен цитатой (строки начинаются с «>») —
      GitHub рисует её выноской с зелёной чертой слева. Ссылка ведёт
@@ -95,7 +96,7 @@ $ echo $MOTTO
 - **Мобильное** — .NET MAUI + Blazor Hybrid · Xamarin.Android
 - **Android-обёртки** — Kotlin · WebView · Material 3 · JS-мосты (SDK 34, JDK 17)
 - **Сайт** — чистый HTML/CSS/JS
-- **Прочее** — PHP (CMS) · Python (инструменты архива) · LLMRouter
+- **Прочее** — PHP (CMS) · Python (инструменты архива: json2txt) · LLMRouter
 
 <!-- ✎ ПЛОЩАДКИ — кнопки в два тона: тёмное поле в цвете поверхности
      сайта (#141414), ярлык слева зелёный у главной кнопки и серый
